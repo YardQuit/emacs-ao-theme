@@ -3,7 +3,7 @@
 ;; Copyright (C) 2026 Michael Jones
 
 ;; Author: Michael A Jones <yardquit@pm.me>
-;; URL: https://github.com/YardQuit/ao
+;; URL: https://github.com/YardQuit/emacs-ao-theme
 ;; Package-Requires: ((emacs "28.1"))
 ;; Keywords: faces, theme
 

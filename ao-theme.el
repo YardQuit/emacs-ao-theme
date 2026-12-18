@@ -4,7 +4,7 @@
 
 ;; Author: Michael A Jones <yardquit@pm.me>
 ;; Maintainer: Michael A Jones <yardquit@pm.me>
-;; URL: https://github.com/YardQuit/ao
+;; URL: https://github.com/YardQuit/emacs-ao-theme
 ;; Version: 0.1.0
 ;; Package-Requires: ((emacs "28.1"))
 ;; Keywords: faces, theme, accessibility
